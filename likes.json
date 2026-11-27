@@ -13,7 +13,7 @@
   "/30-内容创作/公众号-ClaudeOpus做App官网宣传片/文章正文/": {
    "title": "几个提示词做出 iOS App、官网和发布视频：用 Claude Opus 5.5 复刻一款\"月入 200 万美元\"的发票 App",
    "likes": 1,
-   "views": 3
+   "views": 4
   },
   "/点赞排行/": {
    "title": "点赞排行",
@@ -253,7 +253,7 @@
   "/30-内容创作/公众号-扎克伯格Muse个人智能体/文章正文/": {
    "title": "扎克伯格谈 Muse：给每人一台 24 小时干活的个人 AI，据称还会帮你赚钱",
    "likes": 0,
-   "views": 1
+   "views": 2
   },
   "/30-内容创作/公众号-ReactNative全栈房产AppKribb/文章正文/": {
    "title": "React Native 全栈房产 App 完整课：Expo + Clerk + Supabase 做出可上架的 Kribb",
@@ -368,7 +368,7 @@
   "/30-内容创作/公众号-用Opus5.5读稿剪视频/文章正文/": {
    "title": "不看画面也能剪片：用 Opus 5.5 + Claude Code 的「读稿剪辑」10 步法",
    "likes": 0,
-   "views": 3
+   "views": 4
   },
   "/30-内容创作/公众号-TimFerriss十二金句解构英语/文章正文/": {
    "title": "硅谷效率黑客的语言秘密：只用 12 句英文，就能看透一门语言的底层结构",
@@ -568,7 +568,7 @@
   "/30-内容创作/公众号-Harness实践Agent全自动做讲解视频/文章正文/": {
    "title": "Harness 实践：让 Agent 全自动制作知识讲解视频",
    "likes": 0,
-   "views": 1
+   "views": 2
   },
   "/30-内容创作/公众号-用REA逆向安卓APK/文章正文/": {
    "title": "用 REA 和 Claude Code 逆向安卓 APK：一套\"证据优先\"的八步工作流",
@@ -722,6 +722,26 @@
   },
   "/30-内容创作/公众号-用Google-Flow免费做逼真AI-UGC广告/文章正文/": {
    "title": "用 Google Flow + Veo 3.1 Lite 免费做逼真 AI UGC 广告",
+   "likes": 0,
+   "views": 2
+  },
+  "/30-内容创作/公众号-零粉丝借渠道做SaaS/文章正文/": {
+   "title": "没有粉丝也能做 SaaS：不会写代码的亚马逊卖家，48 小时做出产品、用股权「借渠道」，90 天做到月入 2 万美元",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-Claude做灵动岛动画落地页/文章正文/": {
+   "title": "用 Claude Opus 5.5 给喝水 App 做出灵动岛、锁屏小组件和动画落地页",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/X长文-本地大模型10步入门/文章正文/": {
+   "title": "10 步搭建你的第一个本地大模型（完整教程）",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-用Opus5.5做动效视频/文章正文/": {
+   "title": "用 Opus 5.5 + Claude Code 做动效视频：从环境搭建到迭代闭环的完整指南",
    "likes": 0,
    "views": 1
   }
