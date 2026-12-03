@@ -363,12 +363,12 @@
   "/30-内容创作/公众号-18天做4支AI音乐MV/文章正文/": {
    "title": "18天做出4支爆款AI音乐MV：Obie Fernandez的Slopcore全流程实战",
    "likes": 0,
-   "views": 4
+   "views": 5
   },
   "/30-内容创作/公众号-用Opus5.5读稿剪视频/文章正文/": {
    "title": "不看画面也能剪片：用 Opus 5.5 + Claude Code 的「读稿剪辑」10 步法",
    "likes": 0,
-   "views": 6
+   "views": 7
   },
   "/30-内容创作/公众号-TimFerriss十二金句解构英语/文章正文/": {
    "title": "硅谷效率黑客的语言秘密：只用 12 句英文，就能看透一门语言的底层结构",
@@ -1128,12 +1128,12 @@
   "/10-调研报告/AI 文生图文生视频应用机会调研（2026年10月）/": {
    "title": "AI 文生图/文生视频应用机会调研（2026年10月）",
    "likes": 0,
-   "views": 1
+   "views": 2
   },
   "/30-内容创作/公众号-Claude新规KYC申诉和退款/文章正文/": {
    "title": "Claude 新规：KYC、申诉和退款",
    "likes": 0,
-   "views": 2
+   "views": 4
   },
   "/30-内容创作/公众号-Instagram百万粉全流程/文章正文/": {
    "title": "Instagram 百万粉全流程：目标、产量与变现",
@@ -1322,6 +1322,16 @@
   },
   "/30-内容创作/公众号-GrokBot团队14个王牌Bot/文章正文/": {
    "title": "Grok Bot 团队自用的 14 个王牌 Bot：从买耗材、打卡微缩到自动合 PR",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-高盛gs-quant量化技能接入ClaudeCode/摘要/": {
+   "title": "摘要：高盛量化团队开源的 gs-quant，现在能直接装进 Claude Code",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-Claude搭Flagship找客冷邮SaaS/文章正文/": {
+   "title": "用 Claude Opus 5.5 半小时搭出 Flagship：Treg 找客 + OpenMail 冷邮",
    "likes": 0,
    "views": 1
   }
