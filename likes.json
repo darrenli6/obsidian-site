@@ -748,7 +748,7 @@
   "/30-内容创作/公众号-Mac上用HyperFlow和积木人导演拍AI短剧/文章正文/": {
    "title": "在 Mac 上用 HyperFlow 和积木人导演拍 AI 短剧",
    "likes": 0,
-   "views": 3
+   "views": 4
   },
   "/30-内容创作/公众号-彭博causal-ts因果分析/文章正文/": {
    "title": "彭博开源 causal-ts：用 Claude Code 找出「真正推动股价」的因素",
@@ -1133,7 +1133,7 @@
   "/30-内容创作/公众号-Claude新规KYC申诉和退款/文章正文/": {
    "title": "Claude 新规：KYC、申诉和退款",
    "likes": 0,
-   "views": 6
+   "views": 7
   },
   "/30-内容创作/公众号-Instagram百万粉全流程/文章正文/": {
    "title": "Instagram 百万粉全流程：目标、产量与变现",
@@ -1343,7 +1343,7 @@
   "/30-内容创作/公众号-ESP32微控制器入门/文章正文/": {
    "title": "ESP32 是什么、怎么选、怎么用：从微控制器入门到 WLED 灯带实操",
    "likes": 0,
-   "views": 3
+   "views": 4
   },
   "/30-内容创作/公众号-用ClaudeCode做室内设计AI应用/文章正文/": {
    "title": "用 Claude Code 从零做一款室内设计 AI App（完整课程）",
@@ -2189,6 +2189,26 @@
    "title": "一个网站挂件，每月「5 万美元」：Tom 兄弟俩靠挨家挨户上门，把预约工具卖给澳洲技工",
    "likes": 0,
    "views": 1
+  },
+  "/30-内容创作/公众号-把Claude接入Xcode当Swift编程助手/文章正文/": {
+   "title": "把 Claude 接入 Xcode：2 分钟设置 + 示例提示词，给 Swift / SwiftUI 当编程助手",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-Xcode里用Claude做iOS待办App/文章正文/": {
+   "title": "在 Xcode 里用 Claude「Vibe Coding」：从零做出带笔记与 SwiftData 持久化的 iOS 待办 App",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-JasonLee五款近一年月入十万App/文章正文/": {
+   "title": "据称月入 10 万到 200 万美元：Jason Lee 盘点近一年里 5+1 款「没听过却很赚钱」的独立 App",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-WillBaker懒人方法付费广告App/文章正文/": {
+   "title": "「懒人方法」做 App：Will Baker 用 TikTok 付费广告把两款 iOS App 做到月入过万美元",
+   "likes": 0,
+   "views": 2
   }
  }
 }
