@@ -293,7 +293,7 @@
   "/30-内容创作/公众号-React与Three.js打造3D作品集/文章正文/": {
    "title": "3.5 小时做出一个\"能拿奖\"的 3D 开发者作品集：React + Three.js + GSAP 全流程拆解",
    "likes": 0,
-   "views": 5
+   "views": 6
   },
   "/30-内容创作/公众号-性阴影与欲望/文章正文/": {
    "title": "为什么你会想和\"那个人\"上床？——性阴影如何左右欲望",
@@ -1308,7 +1308,7 @@
   "/30-内容创作/公众号-成为实作者的最好时机/文章正文/": {
    "title": "Alexandr Wang：现在是成为实作者的最好时机",
    "likes": 0,
-   "views": 4
+   "views": 5
   },
   "/10-调研报告/Danelfin 调研报告/": {
    "title": "Danelfin 产品调研报告：AI 选股评分平台",
@@ -3057,6 +3057,11 @@
   },
   "/30-内容创作/公众号-用Claude重做Waterllama水豚计步App-Steppybara/文章正文/": {
    "title": "用 Claude 重做年入约 370 万美元的 Waterllama：一只陪你走路的水豚 Steppybara，和喝水 App 的角色化增长打法",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-只听Claude建议7天从零赚1000美元/文章正文/": {
+   "title": "只听 Claude 的建议，7 天从零赚 1000 美元：不用露脸给小商家做 AI 广告，最后利润 658 美元",
    "likes": 0,
    "views": 1
   }
