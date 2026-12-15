@@ -363,7 +363,7 @@
   "/30-内容创作/公众号-18天做4支AI音乐MV/文章正文/": {
    "title": "18天做出4支爆款AI音乐MV：Obie Fernandez的Slopcore全流程实战",
    "likes": 0,
-   "views": 9
+   "views": 10
   },
   "/30-内容创作/公众号-用Opus5.5读稿剪视频/文章正文/": {
    "title": "不看画面也能剪片：用 Opus 5.5 + Claude Code 的「读稿剪辑」10 步法",
@@ -3112,6 +3112,21 @@
   },
   "/30-内容创作/公众号-非技术创始人AI做App用AI数字人营销/文章正文/": {
    "title": "不会写代码，也能做出上架 App Store 的应用？Andrew 用 Codex 做了两款 App，再用 AI 数字人账号做 UGC 营销",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-OpenAI直播发布Skydive语音操控电脑/文章正文/": {
+   "title": "让 ChatGPT 替你操作电脑：OpenAI 直播发布 Skydive，号称点击速度比以往快 17 倍以上，从语音写邮件、画时钟到无障碍剪辑",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-ChatGPT的Skydive语音操控电脑/文章正文/": {
+   "title": "只用语音，让 AI 替你操作电脑：ChatGPT 新模式 Skydive 实测，打赢《星际争霸 2》AI、画《星空》、整理推文数据，却在《赛博朋克 2077》里迷路",
+   "likes": 0,
+   "views": 1
+  },
+  "/30-内容创作/公众号-Brainrot屏幕时间App月入40万美元/文章正文/": {
+   "title": "从每月 1 万美元到 40 万美元：Brainrot 用一只会「腐烂」的大脑宠物，做成游戏化屏幕时间 App",
    "likes": 0,
    "views": 1
   }
