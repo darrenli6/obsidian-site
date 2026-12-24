@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Sync Obsidian vault -> docs/ (with wikilink conversion), build MkDocs, swap into served dir.
 Runs forever, rebuilding whenever the vault changes (polls every INTERVAL seconds)."""
-import os, re, sys, time, shutil, subprocess, posixpath, json, datetime
+import os, re, sys, time, shutil, subprocess, posixpath, json, datetime, fcntl
 VAULT = os.environ.get("VAULT", "/workspace/ob")
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(ROOT, "docs")
@@ -118,6 +118,12 @@ def build_docs():
     return unresolved
 
 def build():
+    os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
+    with open(os.path.join(ROOT, "logs", "build.lock"), "w") as _lk:
+        fcntl.flock(_lk, fcntl.LOCK_EX)
+        _build_locked()
+
+def _build_locked():
     unresolved = build_docs()
     tmp = os.path.join(ROOT, "build_tmp")
     if os.path.exists(tmp): shutil.rmtree(tmp)
@@ -126,6 +132,8 @@ def build():
     if r.returncode != 0:
         log("BUILD FAILED", r.stderr[-2000:]); return
     if r.stderr.strip(): log("mkdocs:", r.stderr.strip()[-1500:])
+    if not os.path.isfile(os.path.join(tmp, "index.html")):
+        log("BUILD ABORTED: missing index.html in build_tmp"); return
     new = os.path.join(ROOT, "builds", "site-%d" % int(time.time() * 1000))
     os.makedirs(os.path.dirname(new), exist_ok=True)
     os.rename(tmp, new)
@@ -138,6 +146,15 @@ def build():
 
 if __name__ == "__main__":
     once = "--once" in sys.argv
+    _daemon_lock = None
+    if not once:
+        os.makedirs(os.path.join(ROOT, "logs"), exist_ok=True)
+        _daemon_lock = open(os.path.join(ROOT, "logs", "builder-daemon.lock"), "w")
+        try:
+            fcntl.flock(_daemon_lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            log("another builder.py daemon is already running; exiting")
+            sys.exit(0)
     last = None
     while True:
         try:

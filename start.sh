@@ -4,6 +4,8 @@ set -u
 cd "$(dirname "$0")"
 D="$PWD"; PORT="${PORT:-8090}"; CF="${CLOUDFLARED:-$HOME/.local/bin/cloudflared}"
 mkdir -p logs
+exec 9>"$D/logs/start.lock"
+flock -n 9 || { echo "start.sh already running"; exit 0; }
 
 # Box DNS remaps Cloudflare edge hosts to 198.18.0.1, which breaks tunnel port 7844.
 # Pin real Cloudflare edge IPs so cloudflared can connect over HTTP/2.
@@ -23,10 +25,10 @@ pkill -f "cloudflared tunnel --no-autoupdate" 2>/dev/null
 sleep 1
 export NO_MKDOCS_2_WARNING=1
 "$D/venv/bin/python" "$D/builder.py" --once >> logs/builder.log 2>&1
-setsid nohup "$D/venv/bin/python" "$D/builder.py" >> logs/builder.log 2>&1 < /dev/null & echo $! > logs/builder.pid
-PORT=$PORT setsid nohup "$D/venv/bin/python" "$D/serve.py" >> logs/serve.log 2>&1 < /dev/null & echo $! > logs/serve.pid
+setsid nohup "$D/venv/bin/python" "$D/builder.py" >> logs/builder.log 2>&1 < /dev/null 9>&- & echo $! > logs/builder.pid
+PORT=$PORT setsid nohup "$D/venv/bin/python" "$D/serve.py" >> logs/serve.log 2>&1 < /dev/null 9>&- & echo $! > logs/serve.pid
 # HTTP/2: QUIC/UDP to Cloudflare edge is often blocked on this box.
-setsid nohup "$CF" tunnel --no-autoupdate --protocol http2 --no-prechecks run obsite >> logs/tunnel.log 2>&1 < /dev/null & echo $! > logs/tunnel.pid
+setsid nohup "$CF" tunnel --no-autoupdate --protocol http2 --no-prechecks run obsite >> logs/tunnel.log 2>&1 < /dev/null 9>&- & echo $! > logs/tunnel.pid
 URL="https://darren.qqx.ai"
 echo "$URL" > logs/url.txt
 echo "builder pid: $(cat logs/builder.pid)  server pid: $(cat logs/serve.pid) (port $PORT)  tunnel pid: $(cat logs/tunnel.pid)"
